@@ -2084,15 +2084,21 @@
  "B0G87MJHNZ": {
   "pc": true,
   "oldPrice": 20.04,
-  "newPrice": 16.99,
+  "newPrice": 13.99,
   "done": false,
-  "by": "Zimo",
-  "ts": "2026-11-10 14:25",
-  "pcAt": "2026-11-10 14:25",
-  "pcBy": "Zimo",
+  "by": "KC",
+  "ts": "2026-11-30 14:35",
+  "pcAt": "2026-11-30 14:35",
+  "pcBy": "KC",
   "doneAt": "",
   "doneBy": "",
   "priceHistory": [
+   {
+    "from": 16.99,
+    "to": 13.99,
+    "at": "2026-11-30 14:35",
+    "by": "KC"
+   },
    {
     "from": 20.04,
     "to": 16.99,
