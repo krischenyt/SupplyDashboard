@@ -4911,13 +4911,21 @@
  "B0DJWRXKPX": {
   "pc": true,
   "oldPrice": 20.67,
-  "newPrice": 20.67,
+  "newPrice": 19.99,
   "done": false,
   "by": "Zimo",
-  "ts": "2026-12-01 10:17",
-  "pcAt": "2026-12-01 10:17",
+  "ts": "2026-12-01 10:18",
+  "pcAt": "2026-12-01 10:18",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 20.67,
+    "to": 19.99,
+    "at": "2026-12-01 10:18",
+    "by": "Zimo"
+   }
+  ]
  }
 }
