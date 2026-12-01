@@ -37,7 +37,7 @@
   "ship": false,
   "status": "",
   "by": "Zimo",
-  "ts": "2026-11-10 14:10",
+  "ts": "2026-12-01 10:29",
   "why": "price",
   "price": 28.9,
   "priceAt": "2026-11-09 15:34",
@@ -51,15 +51,21 @@
   "reqBy": "CL",
   "statusAt": "2026-11-09 15:35",
   "statusBy": "C",
-  "pc": false,
+  "pc": true,
   "oldPrice": 28.9,
-  "newPrice": 0,
+  "newPrice": 28.99,
   "done": false,
-  "pcAt": "2026-11-10 13:24",
+  "pcAt": "2026-12-01 10:29",
   "pcBy": "Zimo",
   "doneAt": "",
   "doneBy": "",
   "priceHistory": [
+   {
+    "from": 28.9,
+    "to": 28.99,
+    "at": "2026-12-01 10:29",
+    "by": "Zimo"
+   },
    {
     "from": 28.9,
     "to": 28.99,
