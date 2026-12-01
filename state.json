@@ -5051,13 +5051,21 @@
  "B0GFH9144V": {
   "pc": true,
   "oldPrice": 29.37,
-  "newPrice": 29.37,
+  "newPrice": 29.99,
   "done": false,
   "by": "Zimo",
   "ts": "2026-12-01 10:19",
   "pcAt": "2026-12-01 10:19",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 29.37,
+    "to": 29.99,
+    "at": "2026-12-01 10:19",
+    "by": "Zimo"
+   }
+  ]
  }
 }
