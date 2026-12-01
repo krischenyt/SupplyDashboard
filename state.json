@@ -5031,13 +5031,21 @@
  "B0F8Y3HBLS": {
   "pc": true,
   "oldPrice": 20.06,
-  "newPrice": 20.06,
+  "newPrice": 19.99,
   "done": false,
   "by": "Zimo",
   "ts": "2026-12-01 10:19",
   "pcAt": "2026-12-01 10:19",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 20.06,
+    "to": 19.99,
+    "at": "2026-12-01 10:19",
+    "by": "Zimo"
+   }
+  ]
  }
 }
