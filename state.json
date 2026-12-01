@@ -4971,13 +4971,21 @@
  "B08PY3Q8XS": {
   "pc": true,
   "oldPrice": 25.92,
-  "newPrice": 25.92,
+  "newPrice": 25.99,
   "done": false,
   "by": "Zimo",
   "ts": "2026-12-01 10:18",
   "pcAt": "2026-12-01 10:18",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 25.92,
+    "to": 25.99,
+    "at": "2026-12-01 10:18",
+    "by": "Zimo"
+   }
+  ]
  }
 }
