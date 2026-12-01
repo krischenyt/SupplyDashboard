@@ -2070,15 +2070,21 @@
  "B0GSCHKK6Y": {
   "pc": true,
   "oldPrice": 17.23,
-  "newPrice": 16.99,
+  "newPrice": 13.99,
   "done": false,
   "by": "Zimo",
-  "ts": "2026-11-10 14:25",
-  "pcAt": "2026-11-10 14:25",
+  "ts": "2026-12-01 10:29",
+  "pcAt": "2026-12-01 10:29",
   "pcBy": "Zimo",
   "doneAt": "",
   "doneBy": "",
   "priceHistory": [
+   {
+    "from": 16.99,
+    "to": 13.99,
+    "at": "2026-12-01 10:29",
+    "by": "Zimo"
+   },
    {
     "from": 17.23,
     "to": 16.99,
