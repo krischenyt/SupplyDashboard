@@ -5111,5 +5111,25 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B0G2N243VD": {
+  "pc": true,
+  "oldPrice": 14.97,
+  "newPrice": 13.99,
+  "priceHistory": [
+   {
+    "from": 14.97,
+    "to": 13.99,
+    "at": "2026-12-01 10:29",
+    "by": "Zimo"
+   }
+  ],
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:29",
+  "pcAt": "2026-12-01 10:29",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
