@@ -5027,5 +5027,17 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B0F8Y3HBLS": {
+  "pc": true,
+  "oldPrice": 20.06,
+  "newPrice": 20.06,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:19",
+  "pcAt": "2026-12-01 10:19",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
