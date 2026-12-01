@@ -4907,5 +4907,17 @@
     ]
    }
   ]
+ },
+ "B0DJWRXKPX": {
+  "pc": true,
+  "oldPrice": 20.67,
+  "newPrice": 20.67,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:17",
+  "pcAt": "2026-12-01 10:17",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
