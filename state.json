@@ -5171,5 +5171,25 @@
   "pcBy": "Zimo",
   "doneAt": "",
   "doneBy": ""
+ },
+ "B0HJJKGCPB": {
+  "pc": true,
+  "oldPrice": 0,
+  "newPrice": 24.99,
+  "priceHistory": [
+   {
+    "from": 0,
+    "to": 24.99,
+    "at": "2026-12-01 10:30",
+    "by": "Zimo"
+   }
+  ],
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:30",
+  "pcAt": "2026-12-01 10:30",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
