@@ -4784,7 +4784,9 @@
  "__notificationReads": {
   "kc": {
    "thread:B0GSS9Z71F:tmwntpz9ruohdrg": true,
-   "msg:B0GSS9Z71F:tmwntpz9ruohdrg:tmwntqhuj8jwt9s": true
+   "msg:B0GSS9Z71F:tmwntpz9ruohdrg:tmwntqhuj8jwt9s": true,
+   "msg:B0GT1YJ8RD:tmwo71pnm63tpul:tmwo72ve9z92wzz": true,
+   "thread:B0GT1YJ8RD:tmwo71pnm63tpul": true
   },
   "olivia": {
    "thread:B0F7NQ81NX:tmwv2wzna59s7f7": true
