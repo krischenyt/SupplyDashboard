@@ -4987,5 +4987,17 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B09TG3RDGS": {
+  "pc": true,
+  "oldPrice": 40.4,
+  "newPrice": 40.4,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:18",
+  "pcAt": "2026-12-01 10:18",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
