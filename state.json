@@ -4927,5 +4927,17 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B0DK69D35M": {
+  "pc": true,
+  "oldPrice": 21.87,
+  "newPrice": 21.87,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:18",
+  "pcAt": "2026-12-01 10:18",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
