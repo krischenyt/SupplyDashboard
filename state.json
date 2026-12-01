@@ -5007,5 +5007,17 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B0FJ3X2KQC": {
+  "pc": true,
+  "oldPrice": 25.87,
+  "newPrice": 25.87,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:19",
+  "pcAt": "2026-12-01 10:19",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
