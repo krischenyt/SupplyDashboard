@@ -3193,15 +3193,21 @@
  "B0GN4RPTHP": {
   "pc": true,
   "oldPrice": 17.03,
-  "newPrice": 13.99,
+  "newPrice": 9.99,
   "done": false,
-  "by": "Rico",
-  "ts": "2026-11-24 17:47",
-  "pcAt": "2026-11-10 14:38",
+  "by": "Zimo",
+  "ts": "2026-12-01 10:28",
+  "pcAt": "2026-12-01 10:28",
   "pcBy": "Zimo",
   "doneAt": "",
   "doneBy": "",
   "priceHistory": [
+   {
+    "from": 13.99,
+    "to": 9.99,
+    "at": "2026-12-01 10:28",
+    "by": "Zimo"
+   },
    {
     "from": 17.03,
     "to": 13.99,
