@@ -5071,13 +5071,21 @@
  "B0F7NM5CXF": {
   "pc": true,
   "oldPrice": 17.15,
-  "newPrice": 17.15,
+  "newPrice": 16.99,
   "done": false,
   "by": "Zimo",
   "ts": "2026-12-01 10:19",
   "pcAt": "2026-12-01 10:19",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 17.15,
+    "to": 16.99,
+    "at": "2026-12-01 10:19",
+    "by": "Zimo"
+   }
+  ]
  }
 }
