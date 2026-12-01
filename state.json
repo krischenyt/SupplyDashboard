@@ -4947,5 +4947,17 @@
     "by": "Zimo"
    }
   ]
+ },
+ "B0CWN5QQ8V": {
+  "pc": true,
+  "oldPrice": 17.76,
+  "newPrice": 17.76,
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:18",
+  "pcAt": "2026-12-01 10:18",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
