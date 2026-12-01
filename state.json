@@ -5131,5 +5131,25 @@
   "pcBy": "Zimo",
   "doneAt": "",
   "doneBy": ""
+ },
+ "B0GN48GGD8": {
+  "pc": true,
+  "oldPrice": 18.24,
+  "newPrice": 16.99,
+  "priceHistory": [
+   {
+    "from": 18.24,
+    "to": 16.99,
+    "at": "2026-12-01 10:29",
+    "by": "Zimo"
+   }
+  ],
+  "done": false,
+  "by": "Zimo",
+  "ts": "2026-12-01 10:29",
+  "pcAt": "2026-12-01 10:29",
+  "pcBy": "Zimo",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
