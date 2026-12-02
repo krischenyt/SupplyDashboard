@@ -5247,6 +5247,32 @@
   "reqBy": "Olivia",
   "shipEventId": "ship-B0H1T5HDVW-mx6io1u0-xlu8l",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "threads": [
+   {
+    "id": "tmx6ioljhnwbep3",
+    "title": "权重上涨，能买到100/D了，需要多备货。",
+    "created": "2026-12-02 11:26",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0H1T5HDVW",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-02 11:26",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmx6ioljh1y621t",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-02 11:26",
+      "text": "ship-B0H1T5HDVW-mx6io1u0-xlu8l"
+     }
+    ]
+   }
+  ]
  }
 }
