@@ -5217,5 +5217,25 @@
   "pcBy": "CL",
   "doneAt": "",
   "doneBy": ""
+ },
+ "B0C8LXD8F2": {
+  "pc": true,
+  "oldPrice": 26.94,
+  "newPrice": 24.99,
+  "priceHistory": [
+   {
+    "from": 26.94,
+    "to": 24.99,
+    "at": "2026-12-02 08:58",
+    "by": "CL"
+   }
+  ],
+  "done": false,
+  "by": "CL",
+  "ts": "2026-12-02 08:58",
+  "pcAt": "2026-12-02 08:58",
+  "pcBy": "CL",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
