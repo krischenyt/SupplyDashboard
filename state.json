@@ -5199,20 +5199,13 @@
   "doneBy": ""
  },
  "B0GZ1CC8DF": {
-  "pc": true,
+  "pc": false,
   "oldPrice": 17.65,
-  "newPrice": 17.64,
-  "priceHistory": [
-   {
-    "from": 17.65,
-    "to": 17.64,
-    "at": "2026-12-01 17:39",
-    "by": "CL"
-   }
-  ],
+  "newPrice": 0,
+  "priceHistory": [],
   "done": false,
   "by": "CL",
-  "ts": "2026-12-01 17:39",
+  "ts": "2026-12-01 17:40",
   "pcAt": "2026-12-01 17:39",
   "pcBy": "CL",
   "doneAt": "",
