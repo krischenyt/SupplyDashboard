@@ -1158,7 +1158,7 @@
   "newPrice": 21.99,
   "done": false,
   "by": "Olivia",
-  "ts": "2026-12-03 13:34",
+  "ts": "2026-12-03 13:35",
   "pcAt": "2026-11-10 14:07",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1174,7 +1174,33 @@
   "ship": true,
   "reqAt": "2026-12-03 13:34",
   "reqBy": "Olivia",
-  "shipEventId": "ship-B0GPRF1TMB-mx82ogqg-zf9z5"
+  "shipEventId": "ship-B0GPRF1TMB-mx82ogqg-zf9z5",
+  "threads": [
+   {
+    "id": "tmx82pjap0dnmiu",
+    "title": "做deal能卖三四十/D，可以发点货方便后续推广。",
+    "created": "2026-12-03 13:35",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0GPRF1TMB",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-03 13:34",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmx82pjao6vd6gw",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-03 13:34",
+      "text": "ship-B0GPRF1TMB-mx82ogqg-zf9z5"
+     }
+    ]
+   }
+  ]
  },
  "B0GZ15FCTW": {
   "pc": true,
