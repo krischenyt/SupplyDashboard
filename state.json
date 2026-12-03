@@ -1157,8 +1157,8 @@
   "oldPrice": 20.82,
   "newPrice": 21.99,
   "done": false,
-  "by": "Zimo",
-  "ts": "2026-11-10 14:07",
+  "by": "Olivia",
+  "ts": "2026-12-03 13:34",
   "pcAt": "2026-11-10 14:07",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1170,7 +1170,11 @@
     "at": "2026-11-10 14:07",
     "by": "Zimo"
    }
-  ]
+  ],
+  "ship": true,
+  "reqAt": "2026-12-03 13:34",
+  "reqBy": "Olivia",
+  "shipEventId": "ship-B0GPRF1TMB-mx82ogqg-zf9z5"
  },
  "B0GZ15FCTW": {
   "pc": true,
