@@ -4649,8 +4649,8 @@
  "B0GFHCCTH6": {
   "ship": true,
   "done": false,
-  "by": "Olivia",
-  "ts": "2026-11-17 14:01",
+  "by": "Rico",
+  "ts": "2026-12-04 17:52",
   "reqAt": "2026-11-17 14:00",
   "reqBy": "Olivia",
   "shipEventId": "ship-B0GFHCCTH6-mwl8kqil-52c9n",
@@ -4663,7 +4663,15 @@
     "created": "2026-11-17 14:01",
     "by": "Olivia",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmx9rc2ooa41tnh",
+      "role": "Supply",
+      "by": "Rico",
+      "at": "2026-12-04 17:52",
+      "text": "OFBA3175 做1102 预计2周内拿货，下一个PO 8890等原料 ETP11/18"
+     }
+    ]
    },
    {
     "id": "legacy-B0GFHCCTH6",
