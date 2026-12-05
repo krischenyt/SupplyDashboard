@@ -5284,7 +5284,7 @@
   "ship": true,
   "done": false,
   "by": "Rico",
-  "ts": "2026-12-04 17:47",
+  "ts": "2026-12-04 17:48",
   "reqAt": "2026-12-02 11:26",
   "reqBy": "Olivia",
   "shipEventId": "ship-B0H1T5HDVW-mx6io1u0-xlu8l",
@@ -5323,7 +5323,10 @@
      }
     ]
    }
-  ]
+  ],
+  "supStatus": "其他原因",
+  "supStatusAt": "2026-12-04 17:48",
+  "supStatusBy": "Rico"
  },
  "B0FJ3ZQ1C7": {
   "ship": true,
