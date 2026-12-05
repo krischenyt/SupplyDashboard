@@ -4689,7 +4689,10 @@
      }
     ]
    }
-  ]
+  ],
+  "supStatus": "待生產",
+  "supStatusAt": "2026-12-04 17:52",
+  "supStatusBy": "Rico"
  },
  "B0G2N5K1F7": {
   "ship": true,
