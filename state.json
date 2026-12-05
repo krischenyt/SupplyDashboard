@@ -4697,8 +4697,8 @@
  "B0G2N5K1F7": {
   "ship": true,
   "done": false,
-  "by": "Olivia",
-  "ts": "2026-11-17 14:09",
+  "by": "Rico",
+  "ts": "2026-12-04 17:58",
   "reqAt": "2026-11-17 14:07",
   "reqBy": "Olivia",
   "shipEventId": "ship-B0G2N5K1F7-mwl8tixi-mwwol",
@@ -4729,7 +4729,10 @@
      }
     ]
    }
-  ]
+  ],
+  "supStatus": "待生產",
+  "supStatusAt": "2026-12-04 17:58",
+  "supStatusBy": "Rico"
  },
  "B0G66W6MH2": {
   "pc": true,
