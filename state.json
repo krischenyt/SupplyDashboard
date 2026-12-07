@@ -1072,7 +1072,7 @@
   "newPrice": 9.99,
   "done": false,
   "by": "Olivia",
-  "ts": "2026-12-07 10:31",
+  "ts": "2026-12-07 10:32",
   "pcAt": "2026-12-01 10:28",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1094,7 +1094,33 @@
   "ship": true,
   "reqAt": "2026-12-07 10:31",
   "reqBy": "Olivia",
-  "shipEventId": "ship-B0GSC9SQ3M-mxdlwm59-y48nz"
+  "shipEventId": "ship-B0GSC9SQ3M-mxdlwm59-y48nz",
+  "threads": [
+   {
+    "id": "tmxdlxyrd9pmo0i",
+    "title": "9.9做deal能卖五六十个，可以从MC发货便于后续推广",
+    "created": "2026-12-07 10:32",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0GSC9SQ3M",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-07 10:31",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmxdlxyrdt2md4v",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-07 10:31",
+      "text": "ship-B0GSC9SQ3M-mxdlwm59-y48nz"
+     }
+    ]
+   }
+  ]
  },
  "B0GS744L6G": {
   "pc": true,
