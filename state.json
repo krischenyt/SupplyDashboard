@@ -5365,13 +5365,21 @@
  "B0HJT3C3D3": {
   "pc": true,
   "oldPrice": 0,
-  "newPrice": 0,
+  "newPrice": 28.95,
   "done": false,
   "by": "Zimo",
   "ts": "2026-12-07 08:59",
   "pcAt": "2026-12-07 08:59",
   "pcBy": "Zimo",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "priceHistory": [
+   {
+    "from": 0,
+    "to": 28.95,
+    "at": "2026-12-07 08:59",
+    "by": "Zimo"
+   }
+  ]
  }
 }
