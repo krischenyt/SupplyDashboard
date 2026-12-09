@@ -1785,7 +1785,7 @@
   "newPrice": 13.99,
   "done": false,
   "by": "Olivia",
-  "ts": "2026-12-08 17:03",
+  "ts": "2026-12-08 17:04",
   "pcAt": "2026-11-10 14:20",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1801,7 +1801,33 @@
   "ship": true,
   "reqAt": "2026-12-08 17:03",
   "reqBy": "Olivia",
-  "shipEventId": "ship-B0GS71C82J-mxffdc4x-sndwt"
+  "shipEventId": "ship-B0GS71C82J-mxffdc4x-sndwt",
+  "threads": [
+   {
+    "id": "tmxffehgb4eal19",
+    "title": "降价到13.99在卖，每天个位数。目前500的货，可从MC发点货便于下次做deal。",
+    "created": "2026-12-08 17:04",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0GS71C82J",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-08 17:03",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmxffehgbosvsp6",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-08 17:03",
+      "text": "ship-B0GS71C82J-mxffdc4x-sndwt"
+     }
+    ]
+   }
+  ]
  },
  "B0BWGY19D1": {
   "pc": true,
