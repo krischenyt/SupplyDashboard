@@ -5458,7 +5458,7 @@
   "ship": true,
   "done": false,
   "by": "Jackson",
-  "ts": "2026-12-09 22:55",
+  "ts": "2026-12-09 22:56",
   "reqAt": "2026-12-09 22:55",
   "reqBy": "Jackson",
   "shipEventId": "ship-B0G62MLLJW-mxh7d6gg-7gfzv",
@@ -5478,6 +5478,13 @@
       "by": "Jackson",
       "at": "2026-12-09 22:55",
       "text": "ship-B0G62MLLJW-mxh7d6gg-7gfzv"
+     },
+     {
+      "id": "tmxh7ehaxsenudt",
+      "role": "Marketing",
+      "by": "Jackson",
+      "at": "2026-12-09 22:56",
+      "text": "会跑低价promotion 8.99 可能需要都给我们把剩下的1000+"
      }
     ]
    }
