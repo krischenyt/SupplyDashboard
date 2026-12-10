@@ -5463,6 +5463,24 @@
   "reqBy": "Jackson",
   "shipEventId": "ship-B0G62MLLJW-mxh7d6gg-7gfzv",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "threads": [
+   {
+    "id": "legacy-B0G62MLLJW",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-09 22:55",
+    "by": "Jackson",
+    "closed": false,
+    "messages": [
+     {
+      "id": "tmxh7do7s5ew2hg",
+      "role": "Marketing",
+      "by": "Jackson",
+      "at": "2026-12-09 22:55",
+      "text": "ship-B0G62MLLJW-mxh7d6gg-7gfzv"
+     }
+    ]
+   }
+  ]
  }
 }
