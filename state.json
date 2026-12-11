@@ -5489,5 +5489,25 @@
     ]
    }
   ]
+ },
+ "B0DGR5T8JG": {
+  "pc": true,
+  "oldPrice": 21.98,
+  "newPrice": 23.99,
+  "priceHistory": [
+   {
+    "from": 21.98,
+    "to": 23.99,
+    "at": "2026-12-11 13:31",
+    "by": "CL"
+   }
+  ],
+  "done": false,
+  "by": "CL",
+  "ts": "2026-12-11 13:31",
+  "pcAt": "2026-12-11 13:31",
+  "pcBy": "CL",
+  "doneAt": "",
+  "doneBy": ""
  }
 }
