@@ -5532,6 +5532,32 @@
   "reqBy": "Paris Z",
   "shipEventId": "ship-B0FCVJZRMF-mxo0crq2-jqq3h",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "threads": [
+   {
+    "id": "tmxo0d3ob0d4d35",
+    "title": "2026/12/14 備貨／發貨",
+    "created": "2026-12-14 17:13",
+    "by": "Paris Z",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0FCVJZRMF",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-14 17:13",
+    "by": "Paris Z",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmxo0d3obdqjeb6",
+      "role": "Marketing",
+      "by": "Paris Z",
+      "at": "2026-12-14 17:13",
+      "text": "ship-B0FCVJZRMF-mxo0crq2-jqq3h"
+     }
+    ]
+   }
+  ]
  }
 }
