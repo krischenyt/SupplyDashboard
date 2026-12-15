@@ -3111,7 +3111,7 @@
   "newPrice": 19.99,
   "done": false,
   "by": "Zimo",
-  "ts": "2026-11-10 14:36",
+  "ts": "2026-12-15 11:22",
   "pcAt": "2026-11-10 14:36",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -3123,7 +3123,11 @@
     "at": "2026-11-10 14:36",
     "by": "Zimo"
    }
-  ]
+  ],
+  "ship": true,
+  "reqAt": "2026-12-15 11:22",
+  "reqBy": "Zimo",
+  "shipEventId": "ship-B0FH1HDTF1-mxp39th7-xg24x"
  },
  "B0GJV1JW2M": {
   "pc": true,
