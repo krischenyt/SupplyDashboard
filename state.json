@@ -5527,7 +5527,7 @@
   "ship": true,
   "done": false,
   "by": "Paris Z",
-  "ts": "2026-12-14 17:13",
+  "ts": "2026-12-14 17:15",
   "reqAt": "2026-12-14 17:13",
   "reqBy": "Paris Z",
   "shipEventId": "ship-B0FCVJZRMF-mxo0crq2-jqq3h",
@@ -5540,7 +5540,15 @@
     "created": "2026-12-14 17:13",
     "by": "Paris Z",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmxo0ephnmk9cmu",
+      "role": "Marketing",
+      "by": "Paris Z",
+      "at": "2026-12-14 17:15",
+      "text": "跑promo，日均销量70+"
+     }
+    ]
    },
    {
     "id": "legacy-B0FCVJZRMF",
