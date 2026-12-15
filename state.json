@@ -1879,7 +1879,15 @@
     "created": "2026-12-15 09:12",
     "by": "Paris Z",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmxoyly5xoazfv7",
+      "role": "Marketing",
+      "by": "Paris Z",
+      "at": "2026-12-15 09:12",
+      "text": "跑deal销量达到了40/day，现在已经暂停deal了，需要MC发货"
+     }
+    ]
    },
    {
     "id": "legacy-B0GQD5WGJP",
