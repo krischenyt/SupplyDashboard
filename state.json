@@ -4225,7 +4225,7 @@
   "newPrice": 24.99,
   "done": false,
   "by": "Olivia",
-  "ts": "2026-11-24 17:33",
+  "ts": "2026-12-15 15:05",
   "pcAt": "2026-11-10 14:50",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -4249,7 +4249,15 @@
     "created": "2026-11-24 17:33",
     "by": "Olivia",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmxpb7wl07f2q37",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-15 15:05",
+      "text": "可以从MC多发点货"
+     }
+    ]
    },
    {
     "id": "legacy-B0HJK8TWHN",
