@@ -1854,8 +1854,8 @@
   "oldPrice": 10.88,
   "newPrice": 9.99,
   "done": false,
-  "by": "Zimo",
-  "ts": "2026-11-10 14:20",
+  "by": "Paris Z",
+  "ts": "2026-12-14 16:52",
   "pcAt": "2026-11-10 14:20",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1867,7 +1867,11 @@
     "at": "2026-11-10 14:20",
     "by": "Zimo"
    }
-  ]
+  ],
+  "ship": true,
+  "reqAt": "2026-12-14 16:52",
+  "reqBy": "Paris Z",
+  "shipEventId": "ship-B0GQD5WGJP-mxnzlnk8-zatrb"
  },
  "B0GKBPHMGV": {
   "pc": true,
