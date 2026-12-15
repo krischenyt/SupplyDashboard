@@ -1855,7 +1855,7 @@
   "newPrice": 0,
   "done": false,
   "by": "Paris Z",
-  "ts": "2026-12-14 16:52",
+  "ts": "2026-12-15 09:12",
   "pcAt": "2026-11-10 14:20",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -1871,7 +1871,33 @@
   "ship": true,
   "reqAt": "2026-12-14 16:52",
   "reqBy": "Paris Z",
-  "shipEventId": "ship-B0GQD5WGJP-mxnzlnk8-zatrb"
+  "shipEventId": "ship-B0GQD5WGJP-mxnzlnk8-zatrb",
+  "threads": [
+   {
+    "id": "tmxoylfnmgphrfh",
+    "title": "2026/12/15 備貨／發貨",
+    "created": "2026-12-15 09:12",
+    "by": "Paris Z",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0GQD5WGJP",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-14 16:52",
+    "by": "Paris Z",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmxoylfnmowyntp",
+      "role": "Marketing",
+      "by": "Paris Z",
+      "at": "2026-12-14 16:52",
+      "text": "ship-B0GQD5WGJP-mxnzlnk8-zatrb"
+     }
+    ]
+   }
+  ]
  },
  "B0GKBPHMGV": {
   "pc": true,
