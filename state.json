@@ -1850,9 +1850,9 @@
   ]
  },
  "B0GQD5WGJP": {
-  "pc": true,
+  "pc": false,
   "oldPrice": 10.88,
-  "newPrice": 9.99,
+  "newPrice": 0,
   "done": false,
   "by": "Paris Z",
   "ts": "2026-12-14 16:52",
