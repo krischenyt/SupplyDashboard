@@ -3783,7 +3783,15 @@
     "created": "2026-12-22 11:21",
     "by": "Paris Z",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmxz3h2om980v1j",
+      "role": "Marketing",
+      "by": "Paris Z",
+      "at": "2026-12-22 11:26",
+      "text": "15.99跑deal卖起来了。50+/day"
+     }
+    ]
    },
    {
     "id": "legacy-B0GYBJ4MJN",
