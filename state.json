@@ -3758,8 +3758,8 @@
   "oldPrice": 20.73,
   "newPrice": 19.99,
   "done": false,
-  "by": "Zimo",
-  "ts": "2026-11-10 14:42",
+  "by": "Paris Z",
+  "ts": "2026-12-22 11:21",
   "pcAt": "2026-11-10 14:42",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -3771,7 +3771,11 @@
     "at": "2026-11-10 14:42",
     "by": "Zimo"
    }
-  ]
+  ],
+  "ship": true,
+  "reqAt": "2026-12-22 11:21",
+  "reqBy": "Paris Z",
+  "shipEventId": "ship-B0GYBJ4MJN-mxz3acf8-vig21"
  },
  "B0GQD45T2R": {
   "pc": true,
