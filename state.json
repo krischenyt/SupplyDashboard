@@ -3759,7 +3759,7 @@
   "newPrice": 19.99,
   "done": false,
   "by": "Paris Z",
-  "ts": "2026-12-22 11:25",
+  "ts": "2026-12-22 11:26",
   "pcAt": "2026-11-10 14:42",
   "pcBy": "Zimo",
   "doneAt": "",
@@ -3772,10 +3772,10 @@
     "by": "Zimo"
    }
   ],
-  "ship": false,
-  "reqAt": "2026-12-22 11:21",
+  "ship": true,
+  "reqAt": "2026-12-22 11:26",
   "reqBy": "Paris Z",
-  "shipEventId": "ship-B0GYBJ4MJN-mxz3acf8-vig21",
+  "shipEventId": "ship-B0GYBJ4MJN-mxz3gr6v-1rse1",
   "threads": [
    {
     "id": "tmxz3ag5ff9esoz",
