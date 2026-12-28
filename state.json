@@ -195,7 +195,15 @@
     "created": "2026-12-28 12:59",
     "by": "Zimo",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmy7rhm0huexe03",
+      "role": "Marketing",
+      "by": "Zimo",
+      "at": "2026-12-28 13:00",
+      "text": "13.99 50-60/day 可以多备货"
+     }
+    ]
    },
    {
     "id": "legacy-B0G2MWSJTY",
