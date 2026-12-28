@@ -5773,6 +5773,32 @@
   "reqBy": "Olivia",
   "shipEventId": "ship-B0GPRFW4X4-my7pu1l5-6r1fw",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "threads": [
+   {
+    "id": "tmy7pupp6a5nzpi",
+    "title": "deal后权重上涨，13.99卖到90个/D，需要工厂备货。",
+    "created": "2026-12-28 12:14",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0GPRFW4X4",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-28 12:14",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmy7pupp618i0kp",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-28 12:14",
+      "text": "ship-B0GPRFW4X4-my7pu1l5-6r1fw"
+     }
+    ]
+   }
+  ]
  }
 }
