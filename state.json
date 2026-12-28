@@ -147,12 +147,12 @@
   "supStatusBy": "Rico"
  },
  "B0G2MWSJTY": {
-  "ship": false,
+  "ship": true,
   "status": "",
   "by": "Zimo",
   "ts": "2026-12-28 13:00",
-  "reqAt": "2026-11-09 16:43",
-  "reqBy": "?",
+  "reqAt": "2026-12-28 13:00",
+  "reqBy": "Zimo",
   "statusAt": "2026-11-09 16:43",
   "statusBy": "?",
   "price": 9.9,
@@ -171,11 +171,11 @@
     "by": "Zimo"
    }
   ],
-  "done": true,
+  "done": false,
   "pcAt": "2026-11-10 10:56",
   "pcBy": "Zimo",
-  "doneAt": "2026-11-10 17:21",
-  "doneBy": "Rico",
+  "doneAt": "",
+  "doneBy": "",
   "mkt": "降价13.99 45/day 目前9.99 promo 100+/day",
   "mktComment": "降价13.99 45/day 目前9.99 promo 100+/day",
   "comment": "降价13.99 45/day 目前9.99 promo 100+/day",
@@ -220,7 +220,8 @@
      }
     ]
    }
-  ]
+  ],
+  "shipEventId": "ship-B0G2MWSJTY-my7rh7pn-ril95"
  },
  "B0G67LX6V5": {
   "ship": true,
