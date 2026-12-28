@@ -147,10 +147,10 @@
   "supStatusBy": "Rico"
  },
  "B0G2MWSJTY": {
-  "ship": true,
+  "ship": false,
   "status": "",
   "by": "Zimo",
-  "ts": "2026-12-28 12:59",
+  "ts": "2026-12-28 13:00",
   "reqAt": "2026-11-09 16:43",
   "reqBy": "?",
   "statusAt": "2026-11-09 16:43",
