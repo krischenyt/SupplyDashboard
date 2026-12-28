@@ -5694,7 +5694,7 @@
   "ship": true,
   "done": false,
   "by": "Olivia",
-  "ts": "2026-12-16 16:58",
+  "ts": "2026-12-28 12:40",
   "reqAt": "2026-12-16 16:58",
   "reqBy": "Olivia",
   "shipEventId": "ship-B0FQZGNNR2-mxqup492-s31k8",
@@ -5707,7 +5707,15 @@
     "created": "2026-12-16 16:58",
     "by": "Olivia",
     "closed": false,
-    "messages": []
+    "messages": [
+     {
+      "id": "tmy7qs2dzkh9afs",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-28 12:40",
+      "text": "deal后权重有上涨，原价卖到30多个/D，需要备货"
+     }
+    ]
    },
    {
     "id": "legacy-B0FQZGNNR2",
