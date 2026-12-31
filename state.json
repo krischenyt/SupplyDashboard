@@ -5860,6 +5860,32 @@
   "reqBy": "Olivia",
   "shipEventId": "ship-B0HJJM4K7S-myawhucv-ihr3x",
   "doneAt": "",
-  "doneBy": ""
+  "doneBy": "",
+  "threads": [
+   {
+    "id": "tmyawi8uto8864o",
+    "title": "能卖起来，平均30多个/D，可多备货",
+    "created": "2026-12-30 17:44",
+    "by": "Olivia",
+    "closed": false,
+    "messages": []
+   },
+   {
+    "id": "legacy-B0HJJM4K7S",
+    "title": "歷史備註（舊版匯入）",
+    "created": "2026-12-30 17:44",
+    "by": "Olivia",
+    "closed": true,
+    "messages": [
+     {
+      "id": "tmyawi8utdt0ll5",
+      "role": "Marketing",
+      "by": "Olivia",
+      "at": "2026-12-30 17:44",
+      "text": "ship-B0HJJM4K7S-myawhucv-ihr3x"
+     }
+    ]
+   }
+  ]
  }
 }
